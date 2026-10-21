@@ -1,16 +1,49 @@
-## Hi there 👋
+## Felix - Senior Software Engineer
 
-<!--
-**fischeversenker/fischeversenker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Open to new opportunities
 
-Here are some ideas to get you started:
+Senior Software Engineer with 15+ years of hands-on development and long-term project experience in insurance and banking. I focus on TypeScript, Angular, and Node.js. I am consistently curious and make a point of trying new trends, frameworks, and technologies to understand their strengths and trade-offs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+With a degree in Media Informatics, I bring solid knowledge of UI ergonomics and usability, plus a good eye for aesthetics. This lets me contribute meaningfully to UX and UI discussions and decisions.
+
+I value clear, efficient communication and act as a bridge between management, design, and engineering. I explain complex technical topics in a way that works for different stakeholders.
+
+### Core Skills
+- TypeScript, Angular, Node.js
+- UI/UX literacy: usability, ergonomics, and design sensibility
+- Building maintainable frontends and robust APIs
+- Collaborative communication across product, design, and engineering
+
+### Domain Experience
+- Insurance
+- Banking
+
+### Tech Highlights
+- Languages: TypeScript, JavaScript, HTML, CSS, PHP, Python, Go
+- Frameworks & Web: Angular, Vue, React/Preact, Svelte, SolidJS, Fresh, NestJS, Node.js, WebSockets, Jest, Playwright, Lerna, Nx, Accessible UIs (WCAG)
+- Databases: PostgreSQL, MongoDB, PlanetScale
+- Hosting & DevOps: Deno Deploy, Netlify, Fly.io, Docker, Kubernetes, Helm, GitLab CI/CD, GitHub Actions, Jenkins
+- AI & LLM: LLM integration, RAG (Retrieval-Augmented Generation), Model Context Protocol (MCP), tool calling, agentic workflows, prompt engineering, Spec-Driven Development (SDD)
+- Other: Vite, Rollup, Webpack, Deno, Bun, Blender, Autodesk Maya, Unity, Adobe Premiere Pro, Adobe After Effects, Adobe Photoshop, DaVinci Resolve, Professional Scrum Product Owner I
+
+### Talks & Presentations
+- Advanced Git
+- "The Complexity Demon" (Clean Code)
+- Deno vs. Node.js
+- "time tracking nerdified" (CLI for Aerion time tracking tool)
+- Frontend performance profiling
+
+### Projects & Open Source
+- Most of my recent work has been in private repositories, so my public GitHub activity does not fully reflect my day-to-day output.
+- My public repositories are mostly experiments (many up to 15 years old) focused on trying out new techniques, frameworks, and tools.
+- Contributor to Angular (https://github.com/angular/angular), Compodoc (https://github.com/compodoc/compodoc), and other open-source projects.
+
+### What I Am Looking For
+- Senior Software Engineer roles where TypeScript, Angular, and Node.js are central
+- Opportunities to shape UX/UI together with product and design
+
+### Get in Touch
+- LinkedIn: https://www.linkedin.com/in/felix-hamann-8a179b157/
+- Email: kontakt@felixhamann.de
+
+If you prefer, open an issue on this repository and I will get back to you.
