@@ -46,7 +46,7 @@ I value clear, efficient communication and act as a bridge between management, d
 - Opportunities to shape UX/UI together with product and design
 
 ### Get in Touch
-- LinkedIn: https://www.linkedin.com/in/felix-hamann-8a179b157/
+- LinkedIn: https://www.linkedin.com/in/fischeversenker/
 - Email: kontakt@felixhamann.de
 
 If you prefer, open an issue on this repository and I will get back to you.
